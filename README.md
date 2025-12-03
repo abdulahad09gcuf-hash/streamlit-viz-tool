@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy==1.26.4
+matplotlib
+plotly
+scikit-learn
+geopandas
+shapely
+pydeck
